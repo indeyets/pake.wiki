@@ -1,3 +1,4 @@
+h2. PEAR installation
 The easiest way to install Pake is to use *pear* tool
 
 For example, this command will install latest stable version of Pake on your system:
@@ -9,3 +10,11 @@ To update existing installation of Pake do the following:
 
 <pre><code>pear update-channels
 pear upgrade indeyets/pake</code></pre>
+
+h2. Standalone installation
+
+If you want to use pake without installing PEAR, or you just can't install it system-wide, you can use the __compact__ version, which is a single executable PHP file. To get one, download the "latest source code":http://github.com/indeyets/pake/downloads, unpack it, then run the following command:
+
+<pre><code>php -f bin/pake.php compact</code></pre>
+
+Then copy <code>target/pake</code> to your <code>$PATH</code>.
