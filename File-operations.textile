@@ -48,9 +48,15 @@ Parse all files found by $arg rule in $target_dir and, if those are php-files, r
 
 h3. OS interaction
 
-h4. pake_sh($cmd)
+h4. pake_sh($cmd, $interactive = false)
 
-Executes shell-command. STDOUT is not shown, but is returned instead. STDERR still goes straight to the screen, which allows to show password-request dialogs, for example.
+Executes shell-command. If *$interactive* flag is not set STDOUT is not shown, but is returned instead. STDERR still goes straight to the screen, which allows to show password-request dialogs, for example.
+
+On the other hand, if *$interactive* flag is set, then command is attached to standard stdin/stdout streams and user can interact with process. This is useful for running editors, for example.
+
+h4. pake_superuser_sh($cmd, $interactive = false)
+
+Command if similar to pake_sh() but it tries to run command as superuser. If current user is "root", already, then it just forwards call to pake_sh(). Otherwise, it will try to run command with *sudo* or *su*, depending on their availability.
 
 h3. Support utilities
 
