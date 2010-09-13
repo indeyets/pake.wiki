@@ -1,1 +1,15 @@
-Welcome to the pake wiki!
+h2. End-user documentation
+# [[Installing Pake]]
+# [[Using Pake]]
+
+h2. Developer Documentation
+# [[Pakefiles]]
+# Helpers
+## [[pakeFinder]] or "How to build a list of files?"
+## [[YAML support]] or "Configuration-files should be readable!"
+## [[File operations]] and other basic-helpers
+## [[Version Control Systems]] or "How do I get my plugin from Git?"
+## [[Deployment tools]] or "How do I publish my project to the hosting server?"
+# Plugins
+## [[Phing Plugin]]
+## [[SimpleTest Plugin]]
