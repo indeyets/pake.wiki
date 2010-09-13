@@ -1,6 +1,6 @@
 h2. PEAR installation
 
-The easiest way to install Pake is to use *pear* tool
+The easiest way to install Pake is to use "pear":http://pear.php.net/ tool
 
 For example, this command will install latest stable version of Pake on your system:
 
