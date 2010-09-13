@@ -1,6 +1,8 @@
-Pake is a build-tool written in PHP, using PHP as a language for describing build-rules. There's no need to use XML or some custom language: PHP knowledge is enough. Pake supports tasks with prerequisites. Pake can be bundled with your application as a single "phar-archive":http://docs.php.net/intro.phar (or even as a single php-file), end-users don't need to install Pake on their systems.
+Pake is a command line utility for executing predefined tasks, inspired by "make":http://en.wikipedia.org/wiki/Make_(software). It is written in PHP and the tasks are also described in PHP.
 
-h2. End-user documentation
+Pake supports tasks with prerequisites. Pake can be bundled with your application as a single "phar archive":http://docs.php.net/intro.phar (or even as a single PHP file), end users don't need to install Pake on their systems.
+
+h2. End user documentation
 * [[Installing Pake]]
 * [[Using Pake]]
 
@@ -8,8 +10,8 @@ h2. Developer Documentation
 * [[Pakefiles]]
 * Helpers
 ** [[pakeFinder]] or "How to build a list of files?"
-** [[YAML support]] or "Configuration-files should be readable!"
-** [[File operations]] and other basic-helpers
+** [[YAML support]] or "Configuration files should be readable!"
+** [[File operations]] and other basic helpers
 ** [[Version Control Systems]] or "How do I get my plugin from Git?"
 ** [[Deployment tools]] or "How do I publish my project to the hosting server?"
 * Plugins
