@@ -1,0 +1,11 @@
+Run default task:
+<pre>pake</pre>
+
+Run "cleanup" task:
+<pre>pake cleanup</pre>
+
+Get list of tasks:
+<pre>pake --tasks</pre>
+
+Get more help:
+<pre>pake --help</pre>
