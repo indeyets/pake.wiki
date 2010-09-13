@@ -2,6 +2,8 @@ Pake is a command line utility for executing predefined tasks, inspired by "make
 
 Pake supports tasks with prerequisites. Pake can be bundled with your application as a single "phar archive":http://docs.php.net/intro.phar (or even as a single PHP file), end users don't need to install Pake on their systems.
 
+Pake can be used for compiling projects from different pieces, generating code, preprocessing templates and deploying projects.
+
 h2. End user documentation
 * [[Installing Pake]]
 * [[Using Pake]]
