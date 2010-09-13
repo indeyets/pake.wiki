@@ -1,0 +1,78 @@
+Pake includes various utulities for common operations. Here are they:
+
+h3. File operations
+
+h4. pake_mkdirs($path, $mode = 0777)
+
+Checks if $path directory exists, and if it doesn't, creates $path directory recursively. You don't need to do additional file_exists() or is_dir() calls. Just call pake_mkdirs("foo/bar/baz") and everything will be done automatically
+
+h4. pake_copy($origin_file, $target_file, $options = array())
+
+Again, Pake will do all required checks and will even create target directory for you, if it doesn't exist. By default, pake will only copy file if $origin_file is newer than $target_file. You can override it by giving array('override' => true) as the last parameter.
+
+h4. pake_rename($origin, $target)
+
+Renames file specified as the first parameter to the name specified by the second parameter.
+
+h4. pake_mirror($arg, $origin_dir, $target_dir, $options = array())
+
+Copies all files and directories which correspond to the $arg rule from $origin_dir to $target_dir. Options parameter is forwarded to pake_copy(), which is used internally.
+
+h4. pake_remove($arg, $target_dir)
+
+Deletes all files and directories which correspond to the $arg rule from $target_dir
+
+h4. pake_touch($arg, $target_dir)
+
+Updates "modified time" of files, which correspond to the $arg rule in $target_dir
+
+h4. pake_replace_tokens_to_dir($arg, $src_dir, $target_dir, $begin_token, $end_token, $tokens)
+
+TODO
+
+h4. pake_replace_tokens($arg, $target_dir, $begin_token, $end_token, $tokens)
+
+TODO
+
+h4. pake_symlink($origin_dir, $target_dir, $copy_on_windows = false)
+
+Creates symlink from $origin_dir to $target_dir. if $copy_on_windows is set to TRUE, then pake_mirror() will be used, in case when symlink functionality is not supported by OS.
+
+h4. pake_chmod($arg, $target_dir, $mode, $umask = 0000)
+
+Applies new POSIX mode to files found by $arg rule in $target_dir. Notice: it is not safe to rely on umask in multithreaded environment.
+
+h4. pake_strip_php_comments($arg, $target_dir = '')
+
+Parse all files found by $arg rule in $target_dir and, if those are php-files, removes comments from them.
+
+h3. OS interaction
+
+h4. pake_sh($cmd)
+
+Executes shell-command. STDOUT is not shown, but is returned instead. STDERR still goes straight to the screen, which allows to show password-request dialogs, for example.
+
+h3. Support utilities
+
+h4. pake_echo_action($section, $text)
+
+This is a standard mean for outputting progress information to the user. Resulting string is divided in 2 columns (each of those is left-aligned). It looks like this:
+
+>> *section* &nbsp;&nbsp; action text goes here
+
+h4. pake_echo_comment($text)
+
+Deliever commenting-message to the user (it will be yellow, if user's terminal supports colors)
+
+h4. pake_echo_error($text)
+
+Deliever error-message to the user (it will be red and alarming, if user's terminal supports colors)
+
+h4. pake_echo($text)
+
+This one just prints free-form message to the user (that is, if she want to see messages). No need to add "\n"
+
+<pre><code><?php
+    pake_echo("Hello!");
+    pake_echo("World!");
+?></code></pre>
