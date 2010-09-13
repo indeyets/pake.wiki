@@ -54,6 +54,19 @@ Executes shell-command. STDOUT is not shown, but is returned instead. STDERR sti
 
 h3. Support utilities
 
+h4. pake_input($question)
+
+This function shows the question and then waits for input from the user. As soon as user presses Enter-key input is returned from this function. It works like this:
+
+<pre><code><?php
+    $age = pake_input("How old are you?");
+    pake_echo_comment('Your age is: '.$age);
+?></code></pre>
+
+<pre>How old are you?
+[>] 18
+   # Your age is: 18</pre>
+
 h4. pake_echo_action($section, $text)
 
 This is a standard mean for outputting progress information to the user. Resulting string is divided in 2 columns (each of those is left-aligned). It looks like this:
