@@ -1,0 +1,44 @@
+Pakefile, first of all, is a PHP file, so all usual rules apply: Pakefiles are started with <b>&lt;?php</b> line, consist of statements and declarations.
+
+Pakefiles can use one of the following names:
+* pakefile
+* Pakefile
+* pakefile.php
+* Pakefile.php
+
+h2. Defining tasks
+
+To define a task, we need to do 3 things:
+<pre><code>pake_desc('Description of foo task'); // 1. describe a task
+pake_task('foo'); // 2. give task a name
+function run_foo()
+{
+    pake_echo('I am the "foo" task'); // 3. define, what task will do
+}</code></pre>
+
+Now, we can run some commands and see the result:
+
+<pre><code>> pake -T
+available pake tasks:
+  foo  > Description of foo task
+
+> pake foo
+I am the "foo" task</code></pre>
+
+Tasks can have dependencies. For example, we can add another task to out pakefile, like this:
+
+<pre><code>pake_desc('Description of bar task');
+pake_task('bar', 'foo'); // second and the following parameters list tasks, which current task depends on
+function run_bar()
+{
+    pake_echo('I am the "BAR" task');
+}
+</code></pre>
+
+Now, let's run this new task:
+
+<pre><code>> pake bar
+I am the "foo" task
+I am the "BAR" task</code></pre>
+
+As "bar" task depends on "foo" task, "foo" task was executed first.
