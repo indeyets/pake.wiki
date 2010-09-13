@@ -60,7 +60,7 @@ Command if similar to pake_sh() but it tries to run command as superuser. If cur
 
 h3. Support utilities
 
-h4. pake_input($question)
+h4. pake_input($question, $default = null)
 
 This function shows the question and then waits for input from the user. As soon as user presses Enter-key input is returned from this function. It works like this:
 
@@ -72,6 +72,29 @@ This function shows the question and then waits for input from the user. As soon
 <pre>How old are you?
 [>] 18
    # Your age is: 18</pre>
+
+h4. pake_select_input($question, array $options, $default = null)
+
+This function shows the question and provides several options, waiting for input from the user. As soon as user presses Enter-key input is returned from this function. *$default*, if specified, has to be numeric index of default option. It works like this:
+
+<pre><code><?php
+    $options = array(
+        '< 18',
+        '18–25',
+        '25–45',
+        '> 45'
+    );
+    $result = pake_select_input('How old are you?', $options, 1);
+    pake_echo('Your age is: '.$result);
+?></code></pre>
+
+<pre>How old are you?
+      (1) < 18
+      (2) 18–25
+      (3) 25–45
+      (4) > 45
+    [> default="2"] 2
+    Your age is: 18–25</pre>
 
 h4. pake_echo_action($section, $text)
 
