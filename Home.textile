@@ -20,3 +20,5 @@ h2. Developer Documentation
 * Plugins
 ** [[Phing Plugin]]
 ** [[SimpleTest Plugin]]
+** [[PEAR Plugin]]
+* [[Extending Pake]] or How do I create a custom tool based on Pake?
