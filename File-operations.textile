@@ -89,12 +89,12 @@ This function shows the question and provides several options, waiting for input
 ?></code></pre>
 
 <pre>How old are you?
-      (1) < 18
-      (2) 18–25
-      (3) 25–45
-      (4) > 45
-    [> default="2"] 2
-    Your age is: 18–25</pre>
+  (1) < 18
+  (2) 18–25
+  (3) 25–45
+  (4) > 45
+[> default="2"] 2
+Your age is: 18–25</pre>
 
 h4. pake_echo_action($section, $text)
 
