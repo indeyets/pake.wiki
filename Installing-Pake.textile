@@ -4,3 +4,8 @@ For example, this command will install latest stable version of Pake on your sys
 
 <pre><code>pear channel-discover pear.indeyets.pp.ru
 pear install indeyets/pake</code></pre>
+
+To update existing installation of Pake do the following:
+
+<pre><code>pear update-channels
+pear upgrade indeyets/pake</code></pre>
