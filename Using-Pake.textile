@@ -8,4 +8,4 @@ Get list of tasks:
 <pre><code>pake --tasks</code></pre>
 
 Get more help:
-<pre>pake --help</pre>
+<pre><code>pake --help</code></pre>
