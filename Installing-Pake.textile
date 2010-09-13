@@ -1,6 +1,6 @@
 The easiest way to install Pake is to use *pear* tool
 
-For example, this command will install Pake 1.2.0a2 on your system:
+For example, this command will install latest stable version of Pake on your system:
 <pre>pear channel-discover pear.indeyets.pp.ru
 pear install indeyets/pake</pre>
 
