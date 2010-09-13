@@ -7,7 +7,7 @@ Pake can be used for compiling projects from different pieces, generating code, 
 h2. End user documentation
 * [[Installing Pake]]
 * [[Using Pake]]
-* [[Frequently Asked Question]]
+* [[Frequently Asked Questions]]
 
 h2. Developer Documentation
 * [[Pakefiles]]
