@@ -22,3 +22,17 @@ _pake_complete() {
 complete -F _pake_complete pake</code></pre>
 
 On some systems this snippet could be saved as /etc/bash_completion.d/pake to become available system wide.
+
+On OS X, you might need an auxiliary bash function, this case named similarly:
+
+<pre><code>
+_get_cword() {
+	return $COMP_CWORD
+}
+_pake_complete() {
+  COMPREPLY=( $( compgen -W "$( pake -T < /dev/null | grep ' > ' | awk '{ print $1 }' )" -- `_get_cword` ) )
+  return 0
+}
+complete -F _pake_complete pake
+</code></pre>
+
