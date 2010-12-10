@@ -5,6 +5,7 @@
 *A:* Sure. Pake uses bash's window size detection mechanism, when it's available. To enable it, add the following to your .bashrc file:
 ```bash
     shopt -s checkwinsize
+    export COLUMNS
 ```
 
 got more questions? Let me know
