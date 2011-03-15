@@ -14,8 +14,7 @@ h2. Task name autocompletion for bash
 
 Add this to ~/.bashrc:
 
-<pre><code>
-_pake_complete() {
+<pre><code>_pake_complete() {
   COMPREPLY=( $( compgen -W "$( pake -T < /dev/null | grep ' > ' | awk '{ print $1 }' )" -- `_get_cword` ) )
   return 0
 }
