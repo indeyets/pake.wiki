@@ -35,3 +35,13 @@ _pake_complete() {
 complete -F _pake_complete pake
 </code></pre>
 
+h2. Task name autocompletion for zsh
+
+Add this to ~/.zshrc:
+
+<pre><code>_pake_complete() {
+    local a
+    read -l a
+    reply=(`pake -P|grep "$a"|cut -d " " -f2|sort|tr '\n' ' '`)
+}
+compctl -K _pake_complete pake</code></pre>
