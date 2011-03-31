@@ -1,21 +1,32 @@
-h2. PEAR installation
+h2. PEAR
+
+h3. Installation
 
 The easiest way to install Pake is to use "pear":http://pear.php.net/ tool
 
 For example, this command will install latest stable version of Pake on your system:
 
-<pre><code>pear channel-discover pear.indeyets.pp.ru
-pear install indeyets/pake</code></pre>
+```
+pear channel-discover pear.symfony-project.com
+pear channel-discover pear.indeyets.pp.ru
+pear install indeyets/pake
+```
+
+h3. Upgrade
 
 To update existing installation of Pake do the following:
 
-<pre><code>pear update-channels
-pear upgrade indeyets/pake</code></pre>
+```
+pear update-channels
+pear upgrade indeyets/pake
+```
 
 h2. Standalone installation
 
 If you want to use pake without installing PEAR, or you just can't install it system-wide, you can use the __compact__ version, which is a single executable PHP file. To get one, download the "latest source code":http://github.com/indeyets/pake/downloads, unpack it, then run the following command:
 
-<pre><code>php -f bin/pake.php compact</code></pre>
+```
+php -f bin/pake.php compact
+```
 
 Then copy <code>target/pake</code> to your <code>$PATH</code>.
