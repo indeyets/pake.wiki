@@ -8,7 +8,7 @@ For example, this command will install latest stable version of Pake on your sys
 
 ```
 pear channel-discover pear.symfony-project.com
-pear channel-discover pear.indeyets.pp.ru
+pear channel-discover pear.indeyets.ru
 pear install indeyets/pake
 ```
 
