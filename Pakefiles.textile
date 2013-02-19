@@ -25,7 +25,7 @@ available pake tasks:
 > pake foo
 I am the "foo" task</code></pre>
 
-Tasks can have dependencies. For example, we can add another task to out pakefile, like this:
+Tasks can have dependencies. For example, we can add another task to our pakefile, like this:
 
 <pre><code>pake_desc('Description of bar task');
 pake_task('bar', 'foo'); // second and the following parameters list tasks, which current task depends on
