@@ -1,4 +1,4 @@
-Pake includes various utulities for common operations. Here are they:
+Pake includes various utilities for common operations. Here they are:
 
 h3. File operations
 
