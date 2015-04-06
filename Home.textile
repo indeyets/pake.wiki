@@ -5,7 +5,6 @@ Pake supports tasks with prerequisites. Pake can be bundled with your applicatio
 Pake can be used for compiling projects from different pieces, generating code, preprocessing templates and deploying projects.
 
 h2. End user documentation
-* [[Installing Pake]]
 * [[Using Pake]]
 * [[Frequently Asked Questions]]
 
